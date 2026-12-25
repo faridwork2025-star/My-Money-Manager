@@ -10,6 +10,9 @@ A personal finance app with private account data based on My Money Manager V1. T
 - Static Firebase Hosting build, cached app shell, Capacitor Android project (the same web assets work inside the Android app).
 - For Android exports, the native share sheet lets you save/share CSV, JSON or generated PDF files. Web exports are normal browser downloads.
 
+## Borrowed & Lent Money
+The dedicated ledger displays all borrowed/lent records across months, balances, full linked repayment history, search, status and direction filters, and CSV export. It uses the existing Firestore schema and rules: a new loan can optionally record its initial cash movement as a transaction with an opening_ ID, not a repayment. Choose the previous-balance option if the cash movement was entered earlier to avoid double counting. Old debts without an opening cash transaction have no original date stored; existing linked payments retain their dates. For the actual device update, let all cloud changes sync and export a backup before replacing the app.
+
 ## Connected project
 This build uses Firebase project `my-money-manager-farid-26`, Mumbai (asia-south1) Standard Firestore, and Email/Password Authentication. The Web SDK config is already included; do not replace it unless you intend to connect another project. The `.firebaserc` file selects the correct project.
 
